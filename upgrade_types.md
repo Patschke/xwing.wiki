@@ -6,9 +6,9 @@
 | 4| Turret |
 | 5| Torpedo    |
 | 6| Missiles     |
-| 7| Not assigned|
+| 7| _Not assigned_ |
 | 8| Crew       |
-| 9| Not assigned |
+| 9| _Not assigned_ |
 |10| Astromech |
 |12| Device     |
 |13|Illicit|
