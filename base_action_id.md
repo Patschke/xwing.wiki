@@ -13,4 +13,4 @@
 | 11| Not Assigned|
 | 12| Reload     |
 | 13| SLAM       |
-| 14| Turn Turret|
+| 14| Rotate |
