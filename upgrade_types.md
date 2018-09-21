@@ -1,0 +1,19 @@
+|ID|upgrade_type|
+|--|------------|
+| 1| Talent     |
+| 2| Sensor     |
+| 3| Cannon     |
+| 4| Turret |
+| 5| Torpedo    |
+| 6| Missiles     |
+| 7| Not assigned|
+| 8| Crew       |
+| 9| Not assigned |
+|10| Astromech |
+|12| Device     |
+|13|Illicit|
+|14|Modification|
+|15|Title|
+|16|Gunner |
+|17|Force|
+|18|S-foils|
