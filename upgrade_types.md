@@ -10,6 +10,7 @@
 | 8| Crew       |
 | 9| _Not assigned_ |
 |10| Astromech |
+|11| _Not assigned_ |
 |12| Device     |
 |13|Illicit|
 |14|Modification|
