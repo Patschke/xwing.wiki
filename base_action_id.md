@@ -1,4 +1,4 @@
-|ID-|Base-Action |
+|ID |Base-Action |
 |---|------------|
 |  1|     Boost  |
 |  2| Focus      |
