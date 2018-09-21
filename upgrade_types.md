@@ -15,5 +15,7 @@
 |14|Modification|
 |15|Title|
 |16|Gunner |
-|17|Force|
+|17|Force Power |
 |18|Configuration|
+
+ID 7 or 9 will probably be Tech. As no Tech cards have been released yet they are not in the JSON received via the API.
