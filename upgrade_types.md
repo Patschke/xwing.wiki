@@ -16,4 +16,4 @@
 |15|Title|
 |16|Gunner |
 |17|Force|
-|18|S-foils|
+|18|Configuration|
